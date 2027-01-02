@@ -31,4 +31,6 @@
     @empty
         <tr><td colspan="{{ auth()->user()->can('kelola-buku') ? 4 : 3 }}">Buku tidak ditemukan.</td></tr>
     @endforelse
-</table></body></html>
+</table>
+</body>
+</html>
